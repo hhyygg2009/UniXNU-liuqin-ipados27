@@ -203,7 +203,11 @@ kernel_args = [
   "offline-hid-home=1",
   "touch=4",
   "touch-hid=1",
-  "touch-fw=1",
+  # THIS UNIT: CSOT panel. d97 (same tablet) ran liuqin_touch_fw=1 = CSOT with working
+  # touch; the author's porting.toml fingerprints CSOT as pid=0x5973 vs Tianma pid=0x5974,
+  # and his own log shows pid=0x5974 on his Tianma unit. Mismatched firmware = left/right
+  # dual-cascade half-screen inversion (his findings note). touch-fw=0 = CSOT.
+  "touch-fw=0",
   "buttons=1",
   "backlight=1",
   "cpufreq=4",
