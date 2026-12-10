@@ -164,20 +164,22 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: UniXNU/build/liuqin-data.dbr
-          key: liuqin-data-seed-v2-440g-24A446
+          key: liuqin-data-seed-v3-64g-24A446
 
       - name: Prepare Data seed (--skip-setup)
         id: data
         working-directory: UniXNU
         run: |
+          GIB=$(python3 -c "import tomllib;print(tomllib.load(open('../device/board.toml','rb'))['payload']['runtime']['data_gib'])")
+          echo "Data seed size: ${GIB} GiB (board.toml [payload.runtime] data_gib)"
           if [ ! -f build/liuqin-data.dbr ]; then
             os_image=$(./unixnu ipsw fetch OS -D ../device | tail -1)
             python3 ../device/scripts/build-liuqin-data-seed.py \
               --unixnu . --os-image "$os_image" \
-              --output build/liuqin-data.dbr --gib 440 --build 24A446 --skip-setup
+              --output build/liuqin-data.dbr --gib "$GIB" --build 24A446 --skip-setup
           else
             python3 ../device/scripts/build-liuqin-data-seed.py \
-              --unixnu . --output build/liuqin-data.dbr --gib 440 --build 24A446 \
+              --unixnu . --output build/liuqin-data.dbr --gib "$GIB" --build 24A446 \
               --skip-setup --if-missing
           fi
 
@@ -207,7 +209,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: UniXNU/build/liuqin-data.dbr
-          key: liuqin-data-seed-v2-440g-24A446
+          key: liuqin-data-seed-v3-64g-24A446
 
       - name: Build liuqin.dtb
         id: dtb
