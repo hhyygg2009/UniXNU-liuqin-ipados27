@@ -10,13 +10,15 @@ description = "Xiaomi Pad 6 Pro (liuqin, SM8475, 12GB/512GB)"
 kit = "sheng"
 
 [userdata]
-# Measured on this 12GB + 512GB Xiaomi Pad 6 Pro (liuqin) via fastboot getvar all (2026-11-24):
-#   logical-block-size = 0x1000 (4096 bytes)
-#   partition-size:userdata = 0x73D3DFB000 bytes (463.31 GiB = 0x73D3DFB 4 KiB sectors)
-# Standard liuqin LUN 0 GPT places userdata (sda35) at first_lba = 0x2A1600 (2758144):
-#   last_lba = 0x2A1600 + 0x73D3DFB - 1 = 0x76753FA (124212218)
+# Measured on THIS unit: Xiaomi Pad 6 Pro (liuqin) 8GB RAM + 128GB UFS.
+# first_lba from the stock V14.0.9.0.TMYCNXM gpt_both0.bin LUN0 entry (parse-gpt.py,
+# CRC-verified); size from fastboot getvar partition-size:userdata = 0x1A72DF9000
+# (2026-12-08): last_lba = 0x2A1600 + 0x1A72DF9 - 1 = 0x1D143F8.
+# Cross-checked against the document97/iPadOS18 boot on this same unit, whose live
+# GPT read reported userdata=2a1600..1d143f8. The reference 512GB value was
+# 124212218 (0x76753FA); do not inherit it -- userdata is grow-to-end and per unit.
 first_lba = 2758144
-last_lba = 124212218
+last_lba = 30491640
 lba_bytes = 4096
 
 [components]
@@ -246,7 +248,9 @@ kernel_args = [
 tool = "scripts/build-boot-runtime.py"
 target = "ios27"
 build = "24A446"
-data_gib = 440
+# THIS unit: 128GB SKU, userdata span 105.79 GiB; OS+SystemOS+headroom
+# must fit alongside Data inside it. Start at the make-data-seed default.
+data_gib = 64
 skip_setup = true
 trust_components = ["StaticTrustCache", "Cryptex1,SystemTrustCache", "Cryptex1,AppTrustCache"]
 wallpapers = ["ipados27", "ipados27-floating"]

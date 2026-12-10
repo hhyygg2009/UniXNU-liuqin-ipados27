@@ -6,6 +6,25 @@
   RamManagerDxe), high DRAM banks are declared directly so DarwinBoot can
   allocate its contiguous XNU kernel window.
 
+  THIS UNIT IS THE 8GB VARIANT -- the high-bank rows below are placeholders,
+  NOT yet valid for this machine. On the same unit, the document97/iPadOS18
+  boot (uefi-liuqin MemoryMapLib, HEAD 200cbd3) reaches an iPadOS desktop with
+  only one high row: {"HYP Reserved", 0x830000000, 0x10000000, Reserv}. That
+  map also converts 0xBB000000..0xE0000000 to allocatable System RAM (its v29
+  note: what let DarwinBoot's contiguous allocation succeed). The 12GB rows
+  here (0x800000000..0xA80000000, "DRAM High Main" @0x8E8000000) describe the
+  author unit's extended high bank; whether this 8GB SKU even has DRAM that
+  high is unverified -- a wrong Conv row there makes UEFI or XNU touch memory
+  that does not exist.
+
+  Before building for THIS unit: probe the live layout (fastboot stage-2
+  `cat /proc/iomem`, TWRP, or Android; look for system RAM segments above
+  0x100000000) and rewrite the High DRAM section from evidence. Until then do
+  not ship an image built from this file to the 8GB tablet beyond `fastboot
+  boot` testing. The low-DDR rows match the document97 verified map (same
+  uefiplat.cfg source) with one deliberate exception kept from the 12GB map:
+  {"Kernel", MEM_RES} is required by sheng's DarwinWindowStart and must stay.
+
   SPDX-License-Identifier: BSD-2-Clause-Patent
 **/
 #include <Library/MemoryMapLib.h>
