@@ -71,11 +71,15 @@ gMemoryDescriptor[] = {
   // UEFI top-down temp buffers during DarwinBoot) so DarwinWindowStart selects gPhysBase=0x8E8004000
   // and all remaining high DRAM below gPhysBase (768 MiB + 2,686 MiB, span 3.62 GiB <= 4 GiB)
   // is safely probed and adopted via darwinboot-memory-outside (~9.37 GiB / ~10.06 GB total).
-  {"DRAM High Low",       0x800000000, 0x30000000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Conv,       WRITE_BACK_XN},
+  // THIS UNIT (8GB): the 12GB high-bank rows are REMOVED pending measurement.
+  // Rationale (2026-12-10): upstream sheng hit a synchronous external abort in
+  // DxeCore clearing memory at 0x8BB300000 when a declared high row outran real
+  // DRAM (shengPkg note), and the 8GB liuqin reached an iPadOS desktop under
+  // document97's map with no high managed window at all. Until this unit's SMEM
+  // RAM-partition table is captured, the safe configuration declares only the
+  // low bank; XNU then runs on low-bank memory (less RAM, bootable). Re-add
+  // rows from measured SDRAM entries to reclaim capacity.
   {"HYP Reserved",        0x830000000, 0x10000000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Reserv,     WRITE_BACK_XN},
-  {"DRAM High Outside",   0x840000000, 0xA7E00000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Conv,       WRITE_BACK_XN},
-  {"Window Split Guard",  0x8E7E00000, 0x00200000,  AddMem,    SYS_MEM,      SYS_MEM_CAP,       Reserv,     WRITE_BACK_XN},
-  {"DRAM High Main",      0x8E8000000, 0x198000000, AddMem,    SYS_MEM,      SYS_MEM_CAP,       Conv,       WRITE_BACK_XN},
 
   // Other Memory Regions
   {"IMEM Base",           0x14680000,  0x0002A000,  NoHob,     MMAP_IO,      INITIALIZED,       Conv,       NS_DEVICE},
