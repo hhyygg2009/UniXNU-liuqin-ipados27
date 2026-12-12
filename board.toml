@@ -177,7 +177,10 @@ timeout = 1
 root_policies = "{tree}/build/sheng-source-storage/root-policies.bin"
 loader = "firmware"
 title = "iPadOS 27 (liuqin)"
-dram_size = "0x80000000"
+# NOTE (2026-12-12): devicetree.py hard-checks this equals the DTS memory reg and
+# takes the ACTUAL value from the DTS for the ADT dram-size. Kept in sync with
+# dts/liuqin.dts (4 GiB @ 0x840000000, d97 parity).
+dram_size = "0x100000000"
 skip_setup_tool = "scripts/seed-data-skip-setup.py"
 panic_screen = false
 kernel_args = [
