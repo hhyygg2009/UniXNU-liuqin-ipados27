@@ -328,7 +328,13 @@ owned_memory_outside_reserved = ["0x80000000:0x80000000"]
 # the window head; even span=2GiB + 3GiB seed starved (head >= seed). packed=false
 # publishes the seed as an initrd through LoadFile2 instead: head = kernel+caches+
 # reserve only (~hundreds of MB), fits any free run. rmx1971/orangepi5 use it too.
-packed_data_ramdisk = false
+# THIS UNIT (2026-12-12, round 9): REVERTED round-5 decision. DarwinBoot.c:959
+# sizes the seed inside the window by ADT node: PackedRAMDisk -> COMPRESSED bytes
+# (~118 MiB), RAMDisk -> EXPANDED bytes (3 GiB). packed=false made the head ~10x
+# BIGGER, not smaller — d97's RAMDisk node is small only because its seed is an
+# ordinary small ramdisk, not a 3 GiB APFS image. packed=true + span=4 GiB: head
+# = kernel + adt + 118 MiB seed + caches + reserve fits one free run.
+packed_data_ramdisk = true
 persistent_data = true
 unique_chip_id = "required"
 
