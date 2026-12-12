@@ -220,6 +220,10 @@ jobs:
         id: wifi-src
         run: |
           git clone --depth 1 https://github.com/UniXNU/Ath12kWifi.git ath12k-shared
+          # Pinned 2026-12-12: upstream added nw_board.pci_mrrs and broke the aggregate
+          # init in LiuqinWifiPlatform.cpp (fixed in 9b8cddd); bump deliberately.
+          git -C ath12k-shared fetch --depth 1 origin 1846d2db2bc0adba9ce5a3de7283a958544ef94c
+          git -C ath12k-shared checkout 1846d2db2bc0adba9ce5a3de7283a958544ef94c
           git clone --depth 1 --branch v7.0.14 --filter=blob:none --sparse https://github.com/gregkh/linux.git linux-ath11k
           git -C linux-ath11k sparse-checkout set \
             drivers/net/wireless/ath \
