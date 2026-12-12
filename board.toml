@@ -277,7 +277,13 @@ chip_id = "8142"
 owned_memory_size = "0x180000000"
 owned_memory_excluded_ranges = 64
 owned_memory_outside_ranges = 64
-owned_memory_outside_reserved = ["0x80000000:0x80000000"]
+# THIS UNIT (8GB, 2026-12-12): the whole low bank is excluded from high-range
+# adoption. With the 12GB high rows removed there is no high DRAM at all; without
+# excluding it here, DarwinWindowStart ranks a low-bank window start first and
+# AllocateSpan fails (HeadSize ~6.3GiB cannot fit in any free run of an 8GB unit):
+# "iPadOS 27 (liuqin) returned: Out of Resources". The 4 GiB at 0x80000000 then
+# only reaches XNU via the outside-ranges table. Revisit when high rows are re-added.
+owned_memory_outside_reserved = ["0x80000000:0x80000000", "0x0:0x100000000"]
 packed_data_ramdisk = true
 persistent_data = true
 unique_chip_id = "required"
