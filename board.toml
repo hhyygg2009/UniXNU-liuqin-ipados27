@@ -180,7 +180,11 @@ title = "iPadOS 27 (liuqin)"
 # NOTE (2026-12-12): devicetree.py hard-checks this equals the DTS memory reg and
 # takes the ACTUAL value from the DTS for the ADT dram-size. Kept in sync with
 # dts/liuqin.dts (4 GiB @ 0x840000000, d97 parity).
-dram_size = "0x800000000"  # mirror of the DTS reg size; devicetree.py hard-checks equality
+# THIS UNIT (2026-12-12, round 8): d97's FINAL ADT (correct-header dump) carries
+# dram-base=0x840000000 dram-size=0x200000000 (8 GiB: 4 GiB node + 4 GiB slack —
+# XNU's physical map extends past the declared node so the window can sit under
+# it). Mirror of the DTS reg below; devicetree.py hard-checks equality.
+dram_size = "0x200000000"
 skip_setup_tool = "scripts/seed-data-skip-setup.py"
 panic_screen = false
 kernel_args = [
