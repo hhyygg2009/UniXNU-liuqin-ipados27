@@ -274,7 +274,12 @@ chip_id = "8142"
 # 6.0 GiB managed span at 0x8DC000000..0xA60000000 + ~3.2 GiB outside high-DRAM adoption
 # (0x800000000..0x830000000 + 0x840000000..0x8DBE00000) via darwinboot-memory-outside (~9.2 GiB total).
 # Keep low 32-bit DDR (0x80000000..0x100000000) out of the outside table so the span stays <= 4 GiB.
-owned_memory_size = "0x180000000"
+# THIS UNIT (8GB, 2026-12-12): first boot died in DarwinBoot AllocateSpan with
+# "Out of Resources" at 6 GiB: the span head = payload (~1.4 GiB expanded seed +
+# kernel + caches) + reserve must fit ONE free run; an 8GB unit never has ~6.3 GiB
+# free after UEFI. d97 (same tablet, iPadOS18 desktop) used 0x100000000. Re-raise
+# only together with SMEM-measured high DRAM rows.
+owned_memory_size = "0x100000000"
 owned_memory_excluded_ranges = 64
 owned_memory_outside_ranges = 64
 owned_memory_outside_reserved = ["0x80000000:0x80000000"]
