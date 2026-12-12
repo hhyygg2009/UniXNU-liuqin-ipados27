@@ -264,7 +264,12 @@ build = "24A446"
 # 64 GiB seed can never boot here (it even exceeds the 8 GiB window cap). Keep
 # seed <= 2 GiB while RAM is 8 GB; Data itself lives in the userdata store window
 # (data-persist=2), this seed only holds first-boot skip-setup deltas.
-data_gib = 2
+# THIS UNIT (2026-12-12): 8 GB RAM. The packed seed travels INSIDE the DarwinBoot
+# window head at its EXPANDED size, so data_gib counts against owned_memory_size
+# directly. make-data-seed.py floors --gib at 3; 3 GiB + payload caches still fit
+# a 4 GiB span head on this unit (64 GiB never could). Data itself is the userdata
+# store window (data-persist=2); this seed only carries first-boot skip-setup deltas.
+data_gib = 3
 skip_setup = true
 trust_components = ["StaticTrustCache", "Cryptex1,SystemTrustCache", "Cryptex1,AppTrustCache"]
 wallpapers = ["ipados27", "ipados27-floating"]
