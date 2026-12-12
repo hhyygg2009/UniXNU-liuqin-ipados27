@@ -46,15 +46,15 @@
         status = "okay";
     };
 
-    // THIS UNIT (2026-12-12, d97-parity): declare the full 32 GiB address window
-    // from the low base. dram-size flows into XNU's physical memory map; a 2 GiB
-    // declaration truncated it so DarwinBoot could never hand over windows >= ~3.5
-    // GiB -> repeated "Out of Resources". d97 declared a high range (4 GiB total)
-    // and booted a 4 GiB span on this tablet; the outside-ranges table is what
-    // actually feeds XNU usable memory, so declaring generously is safe.
-    memory@80000000 {
+    // THIS UNIT (2026-12-12, d97-parity): d97's exact declaration — a 4 GiB range
+    // at 0x840000000. dram-size flows into XNU's physical memory map; the old 2
+    // GiB @ 0x80000000 truncated it so DarwinBoot could never hand over windows
+    // >= ~3.5 GiB -> "Out of Resources" on every attempt. (An earlier 32 GiB
+    // covering reg broke the DTB step: top address 0x880000000 overflows the
+    // 33-bit unit-address of memory@80000000.)
+    memory@840000000 {
         device_type = "memory";
-        reg = <0x0 0x80000000 0x8 0x0>;
+        reg = <0x8 0x40000000 0x1 0x40000000>;
     };
 
     reserved-memory {
