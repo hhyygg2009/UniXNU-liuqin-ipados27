@@ -294,7 +294,12 @@ chip_id = "8142"
 # kernel + caches) + reserve must fit ONE free run; an 8GB unit never has ~6.3 GiB
 # free after UEFI. d97 (same tablet, iPadOS18 desktop) used 0x100000000. Re-raise
 # only together with SMEM-measured high DRAM rows.
-owned_memory_size = "0x100000000"
+# THIS UNIT (2026-12-12, round 4): 4 GiB span STILL failed with the real 3 GiB
+# seed. The low bank's single free run is only ~3.5 GiB (hardware carve-outs +
+# map reserves), and DarwinWindowStart needs ONE free run >= HeadSize (seed +
+# caches + reserve). Span 2 GiB keeps the head inside it with margin. Raise again
+# only together with SMEM-measured high DRAM rows.
+owned_memory_size = "0x80000000"
 owned_memory_excluded_ranges = 64
 owned_memory_outside_ranges = 64
 owned_memory_outside_reserved = ["0x80000000:0x80000000"]
