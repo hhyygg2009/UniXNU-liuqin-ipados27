@@ -243,6 +243,10 @@ kernel_args = [
   "ca-free-wakeup=1",
   "armcpu-self-ipi=1",
   "armcpu-edge=1",
+  # FIRST BOOT ONLY (this unit has no Data volume yet): data-reset=1 seeds the
+  # persistent Data once. REMOVE this line and rebuild after the first desktop
+  # boot, otherwise every reboot wipes it again.
+  "data-reset=1",
   "data-persist=2",
   "disable-watchdogd=1",
   "lite=1",
