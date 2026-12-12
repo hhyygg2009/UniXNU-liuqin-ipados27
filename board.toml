@@ -243,7 +243,10 @@ kernel_args = [
   "ca-free-wakeup=1",
   "armcpu-self-ipi=1",
   "armcpu-edge=1",
-  "data-persist=2",
+  # BRING-UP ONLY (2026-12-12): data-persist=0 keeps NativeUfs from opening the
+  # userdata store window at all, so a boot failure can never corrupt the flashed
+  # SHNGROOT image. Desktop confirmed -> restore data-persist=2 (real Data).
+  "data-persist=0",
   "disable-watchdogd=1",
   "lite=1",
 ]
