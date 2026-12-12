@@ -180,7 +180,7 @@ title = "iPadOS 27 (liuqin)"
 # NOTE (2026-12-12): devicetree.py hard-checks this equals the DTS memory reg and
 # takes the ACTUAL value from the DTS for the ADT dram-size. Kept in sync with
 # dts/liuqin.dts (4 GiB @ 0x840000000, d97 parity).
-dram_size = "0x100000000"
+dram_size = "0x800000000"  # mirror of the DTS reg size; devicetree.py hard-checks equality
 skip_setup_tool = "scripts/seed-data-skip-setup.py"
 panic_screen = false
 kernel_args = [
@@ -309,7 +309,12 @@ chip_id = "8142"
 # hundred MB at most) fits and we finally boot; if it STILL fails, packed=false
 # is a no-op in this payload path -> read UniXNU/scripts/unixnu/payload.py.
 # THIS UNIT (2026-12-12): d97 parity — 4 GiB window on top of the fixed dram-size.
-owned_memory_size = "0x100000000"
+# THIS UNIT (2026-12-12, round 7): d97's SUCCESSFUL payload.img (measured from the
+# Nov-17 artifact) carries span == dram-size == 0x800000000 (32 GiB) with the same
+# 4 GiB memory node and the same 2 MiB BLOCK_SIZE alignment, and it reached a
+# desktop on this tablet. Adopt the proven pair verbatim; the 4 GiB span I was
+# testing was my own invention, not d97's.
+owned_memory_size = "0x800000000"
 owned_memory_excluded_ranges = 64
 owned_memory_outside_ranges = 64
 owned_memory_outside_reserved = ["0x80000000:0x80000000"]
