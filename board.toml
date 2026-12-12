@@ -243,10 +243,7 @@ kernel_args = [
   "ca-free-wakeup=1",
   "armcpu-self-ipi=1",
   "armcpu-edge=1",
-  # BRING-UP ONLY (2026-12-12): data-persist=0 keeps NativeUfs from opening the
-  # userdata store window at all, so a boot failure can never corrupt the flashed
-  # SHNGROOT image. Desktop confirmed -> restore data-persist=2 (real Data).
-  "data-persist=0",
+  "data-persist=2",
   "disable-watchdogd=1",
   "lite=1",
 ]
@@ -302,7 +299,13 @@ chip_id = "8142"
 # THIS UNIT (2026-12-12): d97-parity window (packed=false makes the head small;
 # d97 booted this tablet's iPadOS18 with exactly 4 GiB). Data RAM comes via the
 # outside-ranges table.
-owned_memory_size = "0x100000000"
+# THIS UNIT (2026-12-12, round 6): d97-parity STILL failed. Two hypotheses left:
+# (a) head is still bloated (packed=false ignored -> seed in head);
+# (b) the low bank's biggest free run is far smaller than estimated.
+# 512 MiB span: if packed=false is honored, head (~kernel+caches+reserve, few
+# hundred MB at most) fits and we finally boot; if it STILL fails, packed=false
+# is a no-op in this payload path -> read UniXNU/scripts/unixnu/payload.py.
+owned_memory_size = "0x20000000"
 owned_memory_excluded_ranges = 64
 owned_memory_outside_ranges = 64
 owned_memory_outside_reserved = ["0x80000000:0x80000000"]
