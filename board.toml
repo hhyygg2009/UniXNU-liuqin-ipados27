@@ -299,11 +299,19 @@ chip_id = "8142"
 # map reserves), and DarwinWindowStart needs ONE free run >= HeadSize (seed +
 # caches + reserve). Span 2 GiB keeps the head inside it with margin. Raise again
 # only together with SMEM-measured high DRAM rows.
-owned_memory_size = "0x80000000"
+# THIS UNIT (2026-12-12): d97-parity window (packed=false makes the head small;
+# d97 booted this tablet's iPadOS18 with exactly 4 GiB). Data RAM comes via the
+# outside-ranges table.
+owned_memory_size = "0x100000000"
 owned_memory_excluded_ranges = 64
 owned_memory_outside_ranges = 64
 owned_memory_outside_reserved = ["0x80000000:0x80000000"]
-packed_data_ramdisk = true
+# THIS UNIT (2026-12-12, round 5): back to the d97 layout that reached a desktop on
+# this very tablet. With packed=true DarwinBoot counts the seed's EXPANDED size in
+# the window head; even span=2GiB + 3GiB seed starved (head >= seed). packed=false
+# publishes the seed as an initrd through LoadFile2 instead: head = kernel+caches+
+# reserve only (~hundreds of MB), fits any free run. rmx1971/orangepi5 use it too.
+packed_data_ramdisk = false
 persistent_data = true
 unique_chip_id = "required"
 
