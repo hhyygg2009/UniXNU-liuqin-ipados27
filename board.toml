@@ -305,7 +305,8 @@ chip_id = "8142"
 # 512 MiB span: if packed=false is honored, head (~kernel+caches+reserve, few
 # hundred MB at most) fits and we finally boot; if it STILL fails, packed=false
 # is a no-op in this payload path -> read UniXNU/scripts/unixnu/payload.py.
-owned_memory_size = "0x20000000"
+# THIS UNIT (2026-12-12): d97 parity — 4 GiB window on top of the fixed dram-size.
+owned_memory_size = "0x100000000"
 owned_memory_excluded_ranges = 64
 owned_memory_outside_ranges = 64
 owned_memory_outside_reserved = ["0x80000000:0x80000000"]
