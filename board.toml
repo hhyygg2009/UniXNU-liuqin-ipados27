@@ -254,7 +254,14 @@ target = "ios27"
 build = "24A446"
 # THIS unit: 128GB SKU, userdata span 105.79 GiB; OS+SystemOS+headroom
 # must fit alongside Data inside it. Start at the make-data-seed default.
-data_gib = 64
+# THIS UNIT (2026-12-12): 8 GB RAM. The packed seed travels INSIDE the DarwinBoot
+# window head at its EXPANDED size (KeepPacked only defers staging; RamdiskBytes =
+# expanded logical size), so data_gib counts against owned_memory_size directly:
+# head ~= expanded seed + kernel + caches + reserve must fit one free run.
+# 64 GiB seed can never boot here (it even exceeds the 8 GiB window cap). Keep
+# seed <= 2 GiB while RAM is 8 GB; Data itself lives in the userdata store window
+# (data-persist=2), this seed only holds first-boot skip-setup deltas.
+data_gib = 2
 skip_setup = true
 trust_components = ["StaticTrustCache", "Cryptex1,SystemTrustCache", "Cryptex1,AppTrustCache"]
 wallpapers = ["ipados27", "ipados27-floating"]
