@@ -46,14 +46,12 @@
         status = "okay";
     };
 
-    // d97-exact declaration: the largest contiguous span, 5 GiB (root
-    // #size-cells=2, so reg is <addr_hi addr_lo size_hi size_lo> = 0x1_40000000)
-    // at 0x840000000. dram-size flows into XNU's physical memory map; the old
-    // 2 GiB @ 0x80000000 truncated it so DarwinBoot could never hand over
-    // windows >= ~3.5 GiB -> "Out of Resources" on every attempt.
-    memory@840000000 {
+    // Upstream stage3 parity (menglilongxia 33fc5de7, confirmed bootable):
+    // nominal handoff window; DarwinBoot selects the owned window from the
+    // UEFI memory map (high bank >= 0x840000000, now declared Conv again).
+    memory@80000000 {
         device_type = "memory";
-        reg = <0x8 0x40000000 0x1 0x40000000>;
+        reg = <0x0 0x80000000 0x0 0x80000000>;
     };
 
     reserved-memory {

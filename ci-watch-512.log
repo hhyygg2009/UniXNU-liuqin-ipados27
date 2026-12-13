@@ -1,0 +1,2336 @@
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch less than a minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  * Check out UniXNU/UniXNU
+  * Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  * Check out UniXNU/uefi-sheng
+  * Initialize uefi-sheng submodules (excluding Binaries)
+  * Install liuqinPkg firmware overlay
+  * Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch less than a minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  * Check out UniXNU/UniXNU
+  * Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  * Check out UniXNU/uefi-sheng
+  * Initialize uefi-sheng submodules (excluding Binaries)
+  * Install liuqinPkg firmware overlay
+  * Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch less than a minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  * Check out UniXNU/UniXNU
+  * Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  * Check out UniXNU/uefi-sheng
+  * Initialize uefi-sheng submodules (excluding Binaries)
+  * Install liuqinPkg firmware overlay
+  * Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch less than a minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  * Check out UniXNU/UniXNU
+  * Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  * Check out UniXNU/uefi-sheng
+  * Initialize uefi-sheng submodules (excluding Binaries)
+  * Install liuqinPkg firmware overlay
+  * Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch less than a minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  * Initialize uefi-sheng submodules (excluding Binaries)
+  * Install liuqinPkg firmware overlay
+  * Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch less than a minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  * Initialize uefi-sheng submodules (excluding Binaries)
+  * Install liuqinPkg firmware overlay
+  * Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch less than a minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  * Initialize uefi-sheng submodules (excluding Binaries)
+  * Install liuqinPkg firmware overlay
+  * Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch less than a minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  * Initialize uefi-sheng submodules (excluding Binaries)
+  * Install liuqinPkg firmware overlay
+  * Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch less than a minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  * Initialize uefi-sheng submodules (excluding Binaries)
+  * Install liuqinPkg firmware overlay
+  * Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch less than a minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  * Initialize uefi-sheng submodules (excluding Binaries)
+  * Install liuqinPkg firmware overlay
+  * Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  * Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 1 minute ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  * Install host tools
+  * Restore cached Turnip/Metal/AppSync runtime
+  * Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  * Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  * Resolve configuration and fetch sources
+  * Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 2 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  * Prepare Data seed (--skip-setup)
+  * Bind Data volume UUID to kernel defconfig
+  * Save Data seed cache
+  * Build liuqin.dtb
+  * Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  * Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  * Prelink mapping summary
+  * Build UniXNU EFI package
+  * Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  * Build Turnip/Metal/AppSync runtime & payload.img
+  * Save Turnip/Metal/AppSync runtime cache
+  * Build boot.img
+  * Upload boot.img & kernel diagnostics
+  * Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  X Prepare Data seed (--skip-setup)
+  - Bind Data volume UUID to kernel defconfig
+  - Save Data seed cache
+  - Build liuqin.dtb
+  - Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  - Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  - Prelink mapping summary
+  - Build UniXNU EFI package
+  - Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  - Build Turnip/Metal/AppSync runtime & payload.img
+  - Save Turnip/Metal/AppSync runtime cache
+  - Build boot.img
+  - Upload boot.img & kernel diagnostics
+  - Print failure logs inline
+  * Upload build logs
+  * Clean Apple inputs
+  * Summary
+  * Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 4 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  X Prepare Data seed (--skip-setup)
+  - Bind Data volume UUID to kernel defconfig
+  - Save Data seed cache
+  - Build liuqin.dtb
+  - Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  - Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  - Prelink mapping summary
+  - Build UniXNU EFI package
+  - Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  - Build Turnip/Metal/AppSync runtime & payload.img
+  - Save Turnip/Metal/AppSync runtime cache
+  - Build boot.img
+  - Upload boot.img & kernel diagnostics
+  - Print failure logs inline
+  ✓ Upload build logs
+  ✓ Clean Apple inputs
+  ✓ Summary
+  - Post Run actions/setup-python@v5
+  * Post Check out UniXNU/uefi-sheng
+  * Post Check out UniXNU/UniXNU
+  * Post Check out UniXNU-liuqin (device repo)
+Refreshing run status every 3 seconds. Press Ctrl+C to quit.
+
+* main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 4 minutes ago
+
+JOBS
+* build (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  X Prepare Data seed (--skip-setup)
+  - Bind Data volume UUID to kernel defconfig
+  - Save Data seed cache
+  - Build liuqin.dtb
+  - Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  - Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  - Prelink mapping summary
+  - Build UniXNU EFI package
+  - Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  - Build Turnip/Metal/AppSync runtime & payload.img
+  - Save Turnip/Metal/AppSync runtime cache
+  - Build boot.img
+  - Upload boot.img & kernel diagnostics
+  - Print failure logs inline
+  ✓ Upload build logs
+  ✓ Clean Apple inputs
+  ✓ Summary
+  - Post Run actions/setup-python@v5
+  ✓ Post Check out UniXNU/uefi-sheng
+  ✓ Post Check out UniXNU/UniXNU
+  ✓ Post Check out UniXNU-liuqin (device repo)
+  * Complete job
+X main macOS iPadOS 27 Build (liuqin) · 48942164492
+Triggered via workflow_dispatch about 4 minutes ago
+
+JOBS
+X build in 4m2s (ID 150529471971)
+  ✓ Set up job
+  ✓ Select newest Xcode 26 SDK
+  ✓ Check out UniXNU-liuqin (device repo)
+  ✓ Stage vendored SM8475 SoC repository
+  ✓ Check out UniXNU/UniXNU
+  ✓ Apply device-side UniXNU patches (v4 initrd FAT scanner & nm fix)
+  ✓ Check out UniXNU/uefi-sheng
+  ✓ Initialize uefi-sheng submodules (excluding Binaries)
+  ✓ Install liuqinPkg firmware overlay
+  ✓ Run actions/setup-python@v5
+  ✓ Install host tools
+  ✓ Restore cached Turnip/Metal/AppSync runtime
+  - Install Rust 1.98.0 + rust-src (for AdrenoMetal bridge)
+  ✓ Report toolchain
+  ✓ Resolve configuration and fetch sources
+  ✓ Restore cached Data seed
+  X Prepare Data seed (--skip-setup)
+  - Bind Data volume UUID to kernel defconfig
+  - Save Data seed cache
+  - Build liuqin.dtb
+  - Fetch Ath12kWifi shared ABI & Linux v7.0.14 ath11k/MHI/QMI sources
+  - Build arm64e iPadOS 27 kernel & MH_FILESET prelink
+  - Prelink mapping summary
+  - Build UniXNU EFI package
+  - Build liuqinPkg UEFI firmware (SILICIUM_UEFI.fd)
+  - Build Turnip/Metal/AppSync runtime & payload.img
+  - Save Turnip/Metal/AppSync runtime cache
+  - Build boot.img
+  - Upload boot.img & kernel diagnostics
+  - Print failure logs inline
+  ✓ Upload build logs
+  ✓ Clean Apple inputs
+  ✓ Summary
+  - Post Run actions/setup-python@v5
+  ✓ Post Check out UniXNU/uefi-sheng
+  ✓ Post Check out UniXNU/UniXNU
+  ✓ Post Check out UniXNU-liuqin (device repo)
+  ✓ Complete job
+
+ANNOTATIONS
+X The run was canceled by @hhyygg2009.
+build: .github#1
+
+! Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache/restore@v4, actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+build: .github#2
+
+X The operation was canceled.
+build: .github#30
+
+! Treating blacktop/tap/ipsw as a formula. For the cask, specify the `--cask` flag. To silence this message, use the `--formula` flag.
+build: .github#29
+
+- Due to capacity constraints, jobs targeting macOS arm64 runners may experience longer queue times.
+build: .github#1
+
+EXIT=1
