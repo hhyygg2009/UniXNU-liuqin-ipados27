@@ -179,7 +179,8 @@ loader = "firmware"
 title = "iPadOS 27 (liuqin)"
 # NOTE (2026-12-12): devicetree.py hard-checks this equals the DTS memory reg and
 # takes the ACTUAL value from the DTS for the ADT dram-size. Kept in sync with
-# dts/liuqin.dts (4 GiB @ 0x840000000, d97 parity).
+# dts/liuqin.dts (5 GiB @ 0x840000000 = reg <0x8 0x40000000 0x1 0x40000000> with
+# root #size-cells=2, d97 parity — parse with read_fdt, never hand-read).
 dram_size = "0x140000000"  # DTS reg <0x8 0x40000000 0x1 0x40000000> parses to 5 GiB (root #size-cells=2); devicetree.py hard-checks equality
 skip_setup_tool = "scripts/seed-data-skip-setup.py"
 panic_screen = false
