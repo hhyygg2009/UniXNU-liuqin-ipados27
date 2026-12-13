@@ -198,6 +198,7 @@ kernel_args = [
   "serial=3",
   "debug=0x14e",
   "armcpu-spi-ipi=1",
+  "log=1",
   "amfi_get_out_of_my_way=1",
   "sheng-data-persist=2",
   "kt_fixed_zones=120",
