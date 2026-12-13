@@ -183,7 +183,9 @@ title = "iPadOS 27 (liuqin)"
 # root #size-cells=2, d97 parity — parse with read_fdt, never hand-read).
 dram_size = "0x80000000"  # upstream stage3 parity: DTS memory@80000000 reg = 2 GiB; devicetree.py hard-checks equality
 skip_setup_tool = "scripts/seed-data-skip-setup.py"
-panic_screen = true  # stage3 parity: panics paint on screen (needed while debugging the post-handoff hang)
+panic_screen = false  # 12th-build CI: the 0xa37-byte panic screen overruns the
+  # remaining 0xa30-byte padding by 7 bytes (stage1/2 probe caves eat the rest);
+  # upstream main ships false too. -v + vc-text=1 give the early console instead.
 kernel_args = [
   # 2026-12-13 (11th boot hung after the green handoff bar): restore the stage3
   # debug + IPI args that upstream 33fc5de7 booted with and Build 91 dropped.
