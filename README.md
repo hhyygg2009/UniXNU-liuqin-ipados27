@@ -6,7 +6,9 @@
 
 ## English
 
-**UniXNU Format 2** device repository for **Xiaomi Pad 6 Pro** (`liuqin`, Qualcomm SM8475 / Snapdragon 8+ Gen 1, **8GB + 256GB** default SKU, adaptable to 128GB / 512GB) running **standalone iPadOS 27.0.1 (`24A446`, `arm64e`, `xnu-12377.121.6`)**.
+**UniXNU Format 2** device repository for **Xiaomi Pad 6 Pro** (`liuqin`, Qualcomm SM8475 / Snapdragon 8+ Gen 1, **8GB + 128GB**, adaptable to 256GB / 512GB) running **standalone iPadOS 27.0.1 (`24A446`, `arm64e`, `xnu-12377.121.6`)**.
+
+> **8GB/128GB adaptation (this branch):** based on [jcs66/UniXNU-liuqin-ipados27](https://github.com/jcs66/UniXNU-liuqin-ipados27)'s 8GB tree. Only the `[userdata]` geometry (`last_lba = 30491640`), Data seed size (`80 GiB`) and CSOT panel selection (`touch-fw=0`) differ. The 8GB memory map is device-verified on jcs66's 8GB unit; the 128GB storage values come from this unit's fastboot/GPT measurements and are pending first on-device boot.
 
 For full hardware inputs and technical records, see [porting.toml](porting.toml) and [reports/build73-daily-driver.md](reports/build73-daily-driver.md).
 
@@ -16,7 +18,7 @@ For full hardware inputs and technical records, see [porting.toml](porting.toml)
 | --- | --- | --- |
 | **UEFI & Standalone Boot** | Verified | `uefi-sheng` (`WaipioPkg`) + `SimpleFbDxe`, Android v4 `boot.img` (161 MiB, fits 192 MiB `boot_a`), boots on HyperOS without vendor DXE blobs |
 | **CPU & Deep Sleep** | Verified | 8-core SMP, `armcpu-edge=1` + `armcpu-self-ipi=1`, **`platform-sleep=1` M2/M3 deep sleep & wake verified on real hardware** |
-| **Storage (UFS 3.1)** | Verified | `ShengUfs` LUN 0, verified OS/SystemOS/App Cryptex + persistent APFS Data (`data-persist=2`; `board.toml` configured for 256 GB SKU `last_lba = 61731834`) |
+| **Storage (UFS 3.1)** | Configured | `ShengUfs` LUN 0, OS/SystemOS/App Cryptex + persistent APFS Data (`data-persist=2`; this 128 GB unit uses `last_lba = 30491640`, `data_gib = 80`) |
 | **Display & Backlight** | Verified | 1800×2880 flicker-free GPU presentation (`dpu-scanout=0`, `fb-gpu=1`) + KTZ8866 brightness slider & automatic wake backlight restore |
 | **GPU (Adreno 730)** | Verified | GMU 730.1 + ZAP + Turnip/Metal + 13-level GPU DCVS (`gpu-dcvs=1`) + **`ir3-debug=noaliastex` fixing screen mosaic/artifacts** |
 | **Touch & Buttons** | Verified | Novatek NT36532 dual-cascade multi-touch (`touch-fw=1` Tianma / `touch-fw=0` CSOT) + PMIC power/volume buttons |
@@ -29,14 +31,14 @@ For full hardware inputs and technical records, see [porting.toml](porting.toml)
 ### Panel Vendor Note (`touch-fw`)
 
 Xiaomi Pad 6 Pro ships with two NT36532 dual-chip cascade LCD panels:
-- **Tianma (`pid=0x5974`)**: `touch-fw=1` (default in `board.toml`)
-- **CSOT (`pid=0x5973`)**: `touch-fw=0`
+- **Tianma (`pid=0x5974`)**: `touch-fw=1`
+- **CSOT (`pid=0x5973`)**: `touch-fw=0` (default in `board.toml` on this branch)
 
 Using the wrong vendor firmware causes left/right half-screen touch inversion; switch `touch-fw=0` or `touch-fw=1` in `board.toml` to match your panel.
 
 ### Building & Safe Testing
 
-1. Adjust `[userdata]` (`last_lba`) and `data_gib` in `board.toml` if your tablet is 128 GB or 512 GB (default here is **8 GB + 256 GB**). Keep `kernel_args` under the 1024-byte UEFI limit and keep `ir3-debug=noaliastex`.
+1. Adjust `[userdata]` (`last_lba`) and `data_gib` in `board.toml` if your tablet is 256 GB or 512 GB (default here is **8 GB + 128 GB**). Keep `kernel_args` under the 1024-byte UEFI limit and keep `ir3-debug=noaliastex`.
 2. **Test non-destructively in RAM first** (never overwrites any partition):
    ```bash
    fastboot --set-active=a
@@ -54,7 +56,9 @@ Using the wrong vendor firmware causes left/right half-screen touch inversion; s
 
 ## 简体中文
 
-**小米平板 6 Pro**（`liuqin`，骁龙 8+ Gen 1 / SM8475，本仓库默认适配 **8GB + 256GB**，可按需修改 `board.toml` 适配 128GB / 512GB）的 **UniXNU Format 2** 设备仓库，运行独立 **iPadOS 27.0.1 (`24A446`, `arm64e`, `xnu-12377.121.6`)**。
+**小米平板 6 Pro**（`liuqin`，骁龙 8+ Gen 1 / SM8475，本仓库默认适配 **8GB + 128GB**，可按需修改 `board.toml` 适配 256GB / 512GB）的 **UniXNU Format 2** 设备仓库，运行独立 **iPadOS 27.0.1 (`24A446`, `arm64e`, `xnu-12377.121.6`)**。
+
+> **8GB/128GB 适配说明（本分支）**：基于 [jcs66/UniXNU-liuqin-ipados27](https://github.com/jcs66/UniXNU-liuqin-ipados27) 的 8GB 版本，仅改了 `[userdata]` 几何（`last_lba = 30491640`）、Data seed 大小（`80 GiB`）和屏幕面板选择（`touch-fw=0`，本机 CSOT）。8GB 内存映射已在 jcs66 的 8GB 机器上真机验证；128GB 存储参数来自本机 fastboot/GPT 实测，尚待首次上机确认。
 
 ### 硬件与功能状态（真机实测）
 
@@ -62,7 +66,7 @@ Using the wrong vendor firmware causes left/right half-screen touch inversion; s
 | --- | --- | --- |
 | **UEFI 与独立启动** | 已验证 | `uefi-sheng` + Android v4 `boot.img`（161 MiB，可写入 192 MiB `boot_a`），HyperOS 底层直接启动 |
 | **CPU 与深度休眠** | 已验证 | 8 核 SMP，**`platform-sleep=1` M2/M3 深度休眠与亮屏唤醒真机通过** |
-| **UFS 3.1 存储** | 已验证 | `ShengUfs` + APFS 持久化数据卷（`data-persist=2`，默认配置为 256 GB 分区 `last_lba = 61731834`） |
+| **UFS 3.1 存储** | 已配置 | `ShengUfs` + APFS 持久化数据卷（`data-persist=2`，本机 128 GB 分区 `last_lba = 30491640`，`data_gib = 80`） |
 | **屏幕与背光** | 已验证 | 1800×2880 GPU 合成显示 + KTZ8866 亮度调节 + 唤醒自动恢复背光 |
 | **GPU（Adreno 730）** | 已验证 | Turnip / Metal + 13 档 GPU DCVS + **`ir3-debug=noaliastex` 修复画面花屏/马赛克** |
 | **触控与按键** | 已验证 | NT36532 双级联触控（天马屏 `touch-fw=1` / 华星屏 `touch-fw=0`）+ 电源/音量实体键 |
@@ -75,8 +79,8 @@ Using the wrong vendor firmware causes left/right half-screen touch inversion; s
 ### 屏幕厂商说明（`touch-fw`）
 
 小米平板 6 Pro 存在两种屏幕固件：
-- **天马屏（Tianma，`pid=0x5974`）**：`touch-fw=1`（当前默认）
-- **华星屏（CSOT，`pid=0x5973`）**：`touch-fw=0`
+- **天马屏（Tianma，`pid=0x5974`）**：`touch-fw=1`
+- **华星屏（CSOT，`pid=0x5973`）**：`touch-fw=0`（本分支默认）
 
 如果左右半屏触控反转，修改 `board.toml` 中的 `touch-fw` 即可。
 

@@ -5,23 +5,24 @@ name = "liuqin"
 soc = "SM8475"
 soc_source = "sm8475"
 os_profile = "ipados-27.0.1-24A446"
-description = "Xiaomi Pad 6 Pro (liuqin, SM8475, 8GB/256GB)"
+# This branch is jcs66's 8 GB (LPDDR5) port rebased onto this unit's 128 GB UFS:
+# only the [userdata] geometry and Data seed size differ from upstream 8GB/256GB.
+description = "Xiaomi Pad 6 Pro (liuqin, SM8475, 8GB/128GB)"
 # Maps device package/ to tree/kits/sheng as required by build-sheng-source-storage.py.
 kit = "sheng"
 
 [userdata]
-# Measured on this 8 GB + 256 GB Xiaomi Pad 6 Pro (liuqin) on 2026-12-14, read-only over adb
-# (no partition was written):
+# Measured on THIS 8 GB + 128 GB Xiaomi Pad 6 Pro (liuqin):
 #   logical-block-size = 4096
-#   blockdev --getsize64 /dev/block/sda35 = 241,556,238,336 bytes
-#     = 0x383DDFB 4 KiB sectors = 224.967 GiB
-#   /sys/block/sda/sda35/start = 22,065,152 (512-byte sectors) = 0x2A1600 in 4 KiB sectors,
-#     the same first_lba the 512 GB unit has, so only the end differs.
-#   last_lba = 0x2A1600 + 0x383DDFB - 1 = 0x3ADF3FA (61,731,834)
-# /data reports 58,973,179 f2fs blocks; the 512-block difference is f2fs's own
-# metadata, not a smaller partition, so the GPT end above is the value to use.
+#   fastboot partition-size:userdata = 0x1A72DF9000 (105.79 GiB)
+#     = 0x1A72DF9 4 KiB sectors; 0x2A1600 + 0x1A72DF9 - 1 = 0x1D143F8 (30,491,640)
+#   Cross-checked against the document97/iPadOS 18 boot on the same unit, whose
+#   live GPT read reported userdata = 0x2A1600..0x1D143F8.
+# NOTE: some 128 GB units (e.g. ASGPIPO's) report 0x1A72DFB000 = last_lba 30,491,642,
+#   2 sectors more. This unit's verified boundary is 30,491,640; data_gib=80 leaves
+#   ample margin either way.
 first_lba = 2758144
-last_lba = 61731834
+last_lba = 30491640
 lba_bytes = 4096
 
 [components]
@@ -214,7 +215,7 @@ kernel_args = [
   "offline-hid-home=1",
   "touch=4",
   "touch-hid=1",
-  "touch-fw=1",
+  "touch-fw=0",  # THIS UNIT is CSOT (pid=0x5973); Tianma needs 1
   "buttons=1",
   "backlight=1",
   "cpufreq=4",
@@ -261,7 +262,9 @@ kernel_args = [
 tool = "scripts/build-boot-runtime.py"
 target = "ios27"
 build = "24A446"
-data_gib = 200
+# 128 GB userdata = 105.79 GiB. OS+SystemOS take ~15.6 GiB, so an 80 GiB Data
+# seed fits with ~10 GiB headroom (same choice as ASGPIPO's 8GB/128GB fork).
+data_gib = 80
 skip_setup = true
 trust_components = ["StaticTrustCache", "Cryptex1,SystemTrustCache", "Cryptex1,AppTrustCache"]
 wallpapers = ["ipados27", "ipados27-floating"]

@@ -4,7 +4,7 @@ schema_version = 1
 name = "liuqin"
 soc = "SM8475"
 os_profile = "ipados-27.0.1-24A446"
-summary = "Xiaomi Pad 6 Pro (liuqin, Qualcomm SM8475, 12GB/512GB) running standalone iPadOS 27.0.1 (24A446, arm64e) under UniXNU Format 2 with Adreno 730 Metal, 440 GiB persistent APFS, QCA6490 Wi-Fi, 4xCS35L41 quad speakers, and NT36532 full-screen touch."
+summary = "Xiaomi Pad 6 Pro (liuqin, Qualcomm SM8475, 8GB/128GB) running standalone iPadOS 27.0.1 (24A446, arm64e) under UniXNU Format 2 with Adreno 730 Metal, 80 GiB persistent APFS Data seed, QCA6490 Wi-Fi, 4xCS35L41 quad speakers, and NT36532 CSOT full-screen touch. Device-verified evidence below is from upstream 12GB/512GB and jcs66's 8GB/256GB units; this branch's 128GB storage geometry is measured but pending first boot."
 
 [[area]]
 id = "configuration"
@@ -13,6 +13,7 @@ components = ["ArmDTPlatform", "ArmCpu", "XnuPrelink", "DarwinBoot", "AppleKeySt
 paths = ["board.toml", "feeds.toml", "configs/**", ".github/**", ".gitignore", "LICENSE", "local.toml.example", "README.md", "AGENTS.md", "package/.gitkeep", "soc/**", "patches/unixnu/**", "reports/**"]
 inputs = [
   "Xiaomi Pad 6 Pro (liuqin), Qualcomm SM8475 (Cape), 12GB LPDDR5 + 512GB UFS 3.1",
+  "This branch's unit: 8GB LPDDR5 + 128GB UFS, CSOT panel; fastboot partition-size:userdata=0x1A72DF9000 (last_lba=30491640), data_gib=80",
   "fastboot getvar all (2026-11-24): product=liuqin, socid=531 (0x213), unlocked=yes, current-slot=a",
   "Official UniXNU Format 2 schema and UniXNU-sheng reference configuration targeting ipados-27.0.1-24A446",
 ]
@@ -20,6 +21,7 @@ configuration = [
   "board.toml selects os_profile=ipados-27.0.1-24A446 (arm64e), soc_source=sm8475, kit=sheng, and official UniXNU components.",
   "payload.size_mib=160 keeps the assembled v4 boot.img at 161 MiB so it fits inside the 192 MiB boot_a partition.",
   "payload.runtime.launchd_job_environment sets CI_ENABLE_METAL_GPU=0 for iconservicesagent.",
+  "8GB high-DRAM map (4GiB managed window at 0x868000000..0x980000000) comes from jcs66's device-verified 8GB tree; touch-fw=0 selects CSOT for this unit.",
 ]
 procedure = [
   "Run ./unixnu defconfig liuqin_ipados27_defconfig -D ../UniXNU-liuqin && ./unixnu status --json.",
@@ -33,7 +35,7 @@ completion = [
   "Configuration resolves cleanly, porting-record.py passes, and standalone boot_a boots directly into iPadOS 27.0.1.",
 ]
 limits = [
-  "board.toml [userdata] targets the 512GB SKU (last_lba=124212218); 128GB/256GB SKUs require adjusting last_lba and data_gib.",
+  "board.toml [userdata] targets this 128GB unit (last_lba=30491640, data_gib=80); 256GB/512GB SKUs require their own last_lba and data_gib.",
 ]
 next_action = [
   "Pin UniXNU-sm8475-common to a public remote repository commit in feeds.toml if split out from soc/sm8475.",
