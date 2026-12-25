@@ -16,9 +16,9 @@ on:
           - full
           - kernel
       runner:
-        description: "GitHub-hosted macOS runner. macos-26-intel / macos-15-intel are the x64 pool (macOS 26 image has Xcode 26.6); macos-15 / macos-26 are arm64 and were capacity-constrained."
+        description: "GitHub-hosted macOS runner. macos-26 / macos-15 are arm64 (Xcode 26.6 / 26.3); macos-26-intel is the x64 fallback but Homebrew has no x64 macOS llvm bottles, so it builds llvm from source."
         required: false
-        default: "macos-26-intel"
+        default: "macos-26"
         type: choice
         options:
           - macos-26-intel
@@ -44,7 +44,7 @@ defaults:
 
 jobs:
   build:
-    runs-on: ${{ inputs.runner || 'macos-26-intel' }}
+    runs-on: ${{ inputs.runner || 'macos-26' }}
     timeout-minutes: 360
     env:
       UNIXNU_DEVICE: ${{ github.workspace }}/device

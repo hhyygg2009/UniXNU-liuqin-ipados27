@@ -102,18 +102,18 @@ workflows:
           ./unixnu defconfig liuqin_ipados27_defconfig -D ../device
           ./unixnu fetch -D ../device
           ./unixnu status --json -D ../device > /tmp/status.json || true
-          mkdir -p build "$CACHE_ROOT/data-seed-v2-200g"
-          if [ -f "$CACHE_ROOT/data-seed-v2-200g/liuqin-data.dbr" ] && [ -f "$CACHE_ROOT/data-seed-v2-200g/liuqin-data.dbr.json" ]; then
-            echo "CACHE HIT: reusing 200 GiB Data seed"
-            cp "$CACHE_ROOT/data-seed-v2-200g/liuqin-data.dbr" build/liuqin-data.dbr
-            cp "$CACHE_ROOT/data-seed-v2-200g/liuqin-data.dbr.json" build/liuqin-data.dbr.json
+          mkdir -p build "$CACHE_ROOT/data-seed-v3-80g"
+          if [ -f "$CACHE_ROOT/data-seed-v3-80g/liuqin-data.dbr" ] && [ -f "$CACHE_ROOT/data-seed-v3-80g/liuqin-data.dbr.json" ]; then
+            echo "CACHE HIT: reusing 80 GiB Data seed"
+            cp "$CACHE_ROOT/data-seed-v3-80g/liuqin-data.dbr" build/liuqin-data.dbr
+            cp "$CACHE_ROOT/data-seed-v3-80g/liuqin-data.dbr.json" build/liuqin-data.dbr.json
           else
             os_image=$(./unixnu ipsw fetch OS -D ../device | tail -1)
             test -f "$os_image" || { echo "os_image missing: '$os_image'"; exit 1; }
             python3 ../device/scripts/build-liuqin-data-seed.py \
               --unixnu . --os-image "$os_image" \
-              --output build/liuqin-data.dbr --gib 200 --build 24A446 --skip-setup
-            cp build/liuqin-data.dbr build/liuqin-data.dbr.json "$CACHE_ROOT/data-seed-v2-200g/"
+              --output build/liuqin-data.dbr --gib 80 --build 24A446 --skip-setup
+            cp build/liuqin-data.dbr build/liuqin-data.dbr.json "$CACHE_ROOT/data-seed-v3-80g/"
           fi
           python3 - <<'PY'
           import json, re
